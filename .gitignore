@@ -1,0 +1,15 @@
+# Hasil build Maven
+target/
+
+# File pribadi NetBeans / IDE
+nbproject/private/
+.idea/
+*.iml
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Data aplikasi
+data/
+data-rusak-*/
